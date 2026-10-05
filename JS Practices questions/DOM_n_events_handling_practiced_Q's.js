@@ -262,6 +262,81 @@
 
 
 //= Answer 8
+// let inp = document.querySelector('#itemInput');
+// let btn = document.querySelector('#add');
+// let list = document.querySelector('#list');
+
+// let additem = function(){
+//     if(inp.value.trim()!==""){
+//         let li = document.createElement("li");
+//         li.textContent=`${inp.value}\t`;
+
+//         let del_btn = document.createElement("button");
+//         del_btn.textContent="Delete";
+
+//         li.appendChild(del_btn)
+//         list.appendChild(li);
+
+//         del_btn.addEventListener("click", function(e){
+//             e.target.parentElement.remove();
+//         });
+//     }
+//     inp.value="";
+// }
+
+
+// inp.addEventListener("keydown", function(e){
+//     if(e.code === "Enter"){
+//         additem();
+//     }
+// });
+
+// btn.addEventListener("click", additem)
+
+
+// //btn.addEventListener("click", function(e){
+// //    console.log(e.target);
+// //    console.log(e.currentTarget);
+// // });
+//=----------------------------------------------------
+
+
+
+
+
+//: Question 9 🔥
+// We're going to reuse your shopping-list code, but now introduce a concept that becomes very important in real DOM applications.
+
+//+ New requirement
+// Each item should have two buttons:
+
+// Milk     [Delete] [Complete]
+// Bread    [Delete] [Complete]
+// Eggs     [Delete] [Complete]
+
+// When Complete is clicked, only that particular item's text should become crossed out.
+
+//+ For example:
+
+// Milk     [Delete] [Complete]
+// Bread    [Delete] [Complete]
+// Eggs     [Delete] [Complete]
+
+// Click Complete next to Bread:
+
+// Milk     [Delete] [Complete]
+// Bread    [Delete] [Complete]  ← crossed out
+// Eggs     [Delete] [Complete]
+
+//+ Constraints
+// You should not search the entire document for the item when Complete is clicked.
+// The button already belongs to the item that it should modify.
+
+//+ So the fundamental problem is:
+// How do you move from the clicked Complete button to the specific <li> that contains it, and then change that <li>?
+
+
+//= Answer 9
 let inp = document.querySelector('#itemInput');
 let btn = document.querySelector('#add');
 let list = document.querySelector('#list');
@@ -274,11 +349,19 @@ let additem = function(){
         let del_btn = document.createElement("button");
         del_btn.textContent="Delete";
 
+        let compl_btn = document.createElement("button");
+        compl_btn.textContent = "Complete";
+
         li.appendChild(del_btn)
+        li.appendChild(compl_btn)
         list.appendChild(li);
 
         del_btn.addEventListener("click", function(e){
             e.target.parentElement.remove();
+        });
+
+        compl_btn.addEventListener("click", function(){
+            li.style.textDecoration="line-through";
         });
     }
     inp.value="";
@@ -292,10 +375,10 @@ inp.addEventListener("keydown", function(e){
 });
 
 btn.addEventListener("click", additem)
-
-
-// //btn.addEventListener("click", function(e){
-// //    console.log(e.target);
-// //    console.log(e.currentTarget);
-// // });
 //=----------------------------------------------------
+
+
+
+
+
+
