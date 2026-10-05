@@ -269,14 +269,21 @@ let list = document.querySelector('#list');
 let additem = function(){
     if(inp.value.trim()!==""){
         let li = document.createElement("li");
-        li.textContent=inp.value;
+        li.textContent=`${inp.value}\t`;
 
+        let del_btn = document.createElement("button");
+        del_btn.textContent="Delete";
+
+        li.appendChild(del_btn)
         list.appendChild(li);
 
+        del_btn.addEventListener("click", function(e){
+            e.target.parentElement.remove();
+        });
     }
     inp.value="";
-
 }
+
 
 inp.addEventListener("keydown", function(e){
     if(e.code === "Enter"){
@@ -286,4 +293,9 @@ inp.addEventListener("keydown", function(e){
 
 btn.addEventListener("click", additem)
 
+
+// //btn.addEventListener("click", function(e){
+// //    console.log(e.target);
+// //    console.log(e.currentTarget);
+// // });
 //=----------------------------------------------------
