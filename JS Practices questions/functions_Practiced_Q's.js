@@ -143,3 +143,17 @@ console.log(counter()); ------> 6
 
 // console.log(account2.getBalance());
 // console.log(account1.getBalance()); 
+
+
+
+//+----------------------------------------------------------------------------------------------------------------------
+
+//: Question 1
+//= Answer
+// let sum = (a,b)=> a+b;
+
+// console.log(sum(12,8));
+// console.log(sum(35,15));
+
+
+
