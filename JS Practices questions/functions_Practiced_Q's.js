@@ -157,3 +157,40 @@ console.log(counter()); ------> 6
 
 
 
+//: Question 2
+//= Answer
+// function calculatePrice (p,q){
+//      return p*q;
+// };
+// function calculateDiscount (a,d){
+//      let discountprice = a-d;
+//      return discountprice;
+// }
+
+// amount = calculatePrice(500, 3);
+
+// console.log(calculateDiscount(amount, 200));
+
+
+
+//: Question 3
+//= Answer
+// function caluculateAverage(a,b,c){
+//      return ((a+b+c)/3)
+// }
+// let result = caluculateAverage(85, 90, 95);
+// console.log(result);
+
+
+
+//: Question 4
+//= Answer
+function calculateTotal(p,q){
+     return (p*q);
+}
+
+let a = calculateTotal(500,5);
+console.log(a);
+let b = calculateTotal(150, 8);
+console.log(b);
+
